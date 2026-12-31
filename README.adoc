@@ -65,7 +65,7 @@ not a gap.
 
 == What is baked
 
-* The pinned Rust toolchain (`RUST_VERSION`, currently 1.94.1) with
+* The pinned Rust toolchain (`RUST_VERSION`, currently 1.95.0) with
   clippy + rustfmt, in uid-agnostic homes (`/opt/rustup`, `/opt/cargo`).
 * vcpkg at the pinned baseline (`/opt/vcpkg`), with the two installed
   trees as image layers at their canonical absolute paths —
